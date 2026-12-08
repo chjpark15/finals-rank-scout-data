@@ -1,5 +1,13 @@
 [
   {
+    "id": "discord-1579900985621348482",
+    "title": "We're celebrating the third anniversary of THE FINALS, and we couldn't have done it without you!",
+    "category": "공지사항",
+    "date": "For 3 years, our incredible community has made the game show what it is now. That means lots of friendships, connections, stolen Cashouts and surprises in the Arena!",
+    "summary": "From the bottom of our heart, thank you for being here with us. Here's to many more! See you in the Arena Contestants! <:namaheart:1107969312452526180> @Game Updates",
+    "url": "https://embark.link/three-years"
+  },
+  {
     "id": "discord-1579552886122086532",
     "title": "Depending on where you were in the world when it happened, the debut of Season 1 of THE FINALS either happened on Dec 7 or Dec 8.",
     "category": "공지사항",
@@ -390,13 +398,5 @@
     "date": "Respec Order is back to World Tour tomorrow for some more experimentation! 🧪",
     "summary": "In our 10.3 update we ran a World Tour Stop called Respec Order to test out some new core balance values for health and speed. In 10.12, Respec Order will be returning for two weeks with additional changes to allow for more detailed testing. But first, we'll like to explain what we learned from that first test, what we've changed for the new one, and where these changes might be going in the future. Check out our blogpost by Design Director Matt Lowe 👇 See you in the Arena! <:namaheart:1107969312452526180> @Game Updates",
     "url": "https://www.reachthefinals.com/patchnotes/respec-order-2"
-  },
-  {
-    "id": "discord-1514580791944941629",
-    "title": "Heyo Contestants!",
-    "category": "패치노트",
-    "date": "We’re kicking off this week with new sets in the store, alongside a special sale on some items, brought to you by OSPUZE!",
-    "summary": "See you in the Arena! <:namaheart:1107969312452526180> @Game Updates",
-    "url": "https://www.reachthefinals.com/patchnotes/10-110"
   }
 ]
